@@ -3,8 +3,15 @@
 Small demo repo for synthetic measurements, learning a simple detector operator, and demonstrates:
 - Born inversion on a specified sample
 - the CNN training/inference process
+
+Note that we only include a small subset of dataset (30 samples) to keep this repo self-contained due to size limits. 
+In the paper, we use a bigger (1000 samples) for training the neural network.
 ## Paper
 - https://arxiv.org/pdf/2510.05341
+
+## Pipeline
+
+![IVML pipeline flow](./ivml_flow.png)
 
 ## Repo layout
 - `data/`: small sample numpy inputs needed to run the demos
